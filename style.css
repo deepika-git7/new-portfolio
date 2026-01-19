@@ -1,0 +1,84 @@
+/*NAVBAR*/
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background:#222;
+    color:white;
+
+}
+nav a{
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+/*SECTION*/
+section{
+    padding:40px 30px;
+}
+
+h2{
+    margin-bottom: 20px;
+}
+/*ABOUT*/
+about-text{
+    display:flex;
+}
+.skills{
+    display: flex;
+    gap:15px;
+    flex-wrap: flex;
+}
+.card{
+    padding: 15px 25px;
+    background: #d0cece;
+    border-radius: 5px;
+}
+.projects{
+    display: flex;
+    gap:20px;
+    flex-wrap: flex;
+}
+.project-card{
+    flex: 1 1 250px;
+    padding: 20px;
+    background: #eeebeb;
+    border-radius: 5px;
+}
+.contact{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+
+}
+@media(max-width:768px){
+    .navbar{
+        flex-direction: column;
+        gap:10px;
+    }
+}
+
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px;
+    background-color: #222;
+    color: #fff;
+    margin-top: 1cm;
+    border-radius: 20p;
+}
+
+.footer-links{
+    display: flex;
+    gap:15px;
+
+}
+.footer a{
+    color:#fff;
+    text-decoration: none;
+    font-size: 14px;
+    color:
+}
